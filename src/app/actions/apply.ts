@@ -4,6 +4,7 @@ import { randomInt } from "node:crypto";
 import { z } from "zod";
 import { createServiceClient } from "@/lib/supabase/server";
 import { municipalityName } from "@/lib/divipola";
+import { CONTACT_EMAIL } from "@/lib/site";
 import {
   acceptTermsError,
   departmentError,
@@ -55,7 +56,7 @@ const schema = z
   });
 
 const GENERIC_ERROR =
-  "No pudimos guardar tu postulación. Inténtalo de nuevo en unos minutos o escríbenos a hola@xpertos.com.co.";
+  `No pudimos guardar tu postulación. Inténtalo de nuevo en unos minutos o escríbenos a ${CONTACT_EMAIL}.`;
 
 function readValues(formData: FormData): ApplyFormValues {
   const str = (key: string) => {

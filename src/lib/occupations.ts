@@ -19,6 +19,7 @@ export const FALLBACK_OCCUPATIONS: Occupation[] = [
   { code: "cerrajero", name: "Cerrajero" },
   { code: "jardinero", name: "Jardinero" },
   { code: "aseo", name: "Servicios de aseo y limpieza" },
+  { code: "aire-acondicionado", name: "Técnico de aire acondicionado y refrigeración" },
   { code: "mensajero", name: "Mensajero" },
 ];
 

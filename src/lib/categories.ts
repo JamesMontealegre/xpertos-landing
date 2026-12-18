@@ -10,7 +10,7 @@ export type Category = {
 };
 
 /**
- * Lista estática de respaldo (las 8 categorías del seed). Se usa si la base
+ * Lista estática de respaldo (las categorías de las migraciones). Se usa si la base
  * no responde, para que la landing nunca se rompa. Los `id` son los slugs:
  * la Server Action los resuelve a uuid al recibir el formulario.
  */
@@ -23,6 +23,7 @@ export const FALLBACK_CATEGORIES: Category[] = [
   { id: "pintura", slug: "pintura", name: "Pintura", description: "Pintura interior y exterior, estuco y acabados", icon: "paintbrush" },
   { id: "jardineria", slug: "jardineria", name: "Jardinería", description: "Mantenimiento de jardines, poda y paisajismo", icon: "leaf" },
   { id: "cerrajeria", slug: "cerrajeria", name: "Cerrajería", description: "Apertura, cambio de guardas y seguridad", icon: "key" },
+  { id: "aire-acondicionado", slug: "aire-acondicionado", name: "Aire acondicionado", description: "Instalación, mantenimiento y reparación de equipos", icon: "air-vent" },
 ];
 
 /**

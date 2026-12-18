@@ -26,7 +26,7 @@ export async function Services() {
           title="¿Qué necesitas resolver?"
           description="Estas son las categorías en las que trabajamos. Todos los expertos pasan por la misma verificación."
         />
-        <ul className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {categories.map((category) => (
             <li
               key={category.id}
